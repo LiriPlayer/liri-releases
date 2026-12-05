@@ -1,28 +1,37 @@
 # Liri Media Player
 
-Media Player für **Android TV, Fire TV und Android** (Handy/Tablet).
+Media Player für **Android TV, Google TV, Fire TV und Android** (Handy/Tablet) – Live TV mit TV-Programm, Filme und Serien aus deiner eigenen Playlist (M3U oder Xtream-Login). Kostenlos, ohne Werbung, ohne Konto.
+
+Die App enthält und liefert **keine Sender, Inhalte, Playlists oder Server**. Verwende nur Quellen, für die du die nötigen Rechte hast.
 
 ## Herunterladen
 
-**Neueste Version (APK):**
-https://github.com/LiriPlayer/liri-releases/releases/latest/download/Liri.apk
+| Gerät | Store |
+|---|---|
+| **Android TV, Google TV, Handy, Tablet** | [Google Play](https://play.google.com/store/apps/details?id=ch.leo.iptvplayer) |
+| **Fire TV, Fire Tablet** | [Amazon Appstore](https://www.amazon.com/dp/B0HPCPWDMG) – oder auf dem Fire TV nach **„liri“** suchen |
 
-### Fire TV
-1. Im Amazon-Store die App **Downloader** installieren.
-2. Einstellungen → Mein Fire TV → Entwickleroptionen → **Unbekannte Apps installieren** → Downloader erlauben.
-3. In Downloader den Link oben eingeben → **Installieren**.
+Updates kommen automatisch über den Store.
 
-### Android TV / Handy
-Link oben im Browser öffnen, Datei öffnen und **Installieren** (beim ersten Mal das Installieren aus dieser Quelle erlauben).
+**Frühere APK-Version (Beta) installiert?** Bei Google Play einfach installieren – Playlists und Einstellungen bleiben. Für Amazon zuerst *Einstellungen → Sicherung → Sicherung speichern*, alte Version deinstallieren, Store-Version installieren, *Sicherung laden*.
 
 ## Bedienungsanleitung
-➜ **[Anleitung lesen](ANLEITUNG.md)** – Installieren, Einrichten, Fernbedienung, Handy-Gesten, Einstellungen.
+➜ **[Anleitung lesen](ANLEITUNG.md)** – Einrichten, Fernbedienung, TV-Programm, Filme & Serien, Handy-Gesten, Einstellungen.
 
-## Updates
-Die App meldet neue Versionen selbst („Update verfügbar“ → Installieren).
-Alle Versionen: [Releases](https://github.com/LiriPlayer/liri-releases/releases)
+---
 
-## Kontakt
-mediaplayerliri@proton.me
+## English
 
-© Liri Media Player
+Media player for **Android TV, Google TV, Fire TV and Android** (phone/tablet) – live TV with TV guide, movies and series from your own playlist (M3U or Xtream login). Free, no ads, no account.
+
+The app does **not contain or provide any channels, content, playlists or servers**.
+
+**Get it:** [Google Play](https://play.google.com/store/apps/details?id=ch.leo.iptvplayer) (Android TV, Google TV, phone, tablet) · [Amazon Appstore](https://www.amazon.com/dp/B0HPCPWDMG) (Fire TV, Fire tablet)
+
+➜ **[User guide](MANUAL.md)**
+
+---
+
+[Datenschutz](datenschutz.html) · [Privacy](privacy.html) · [Open Source / FFmpeg](opensource.html)
+
+Kontakt / Contact: mediaplayerliri@proton.me · © Liri Media Player
