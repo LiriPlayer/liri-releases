@@ -1,6 +1,6 @@
 # Liri Media Player – User Guide
 
-*[Deutsche Version](ANLEITUNG.html)* · Version 1.5.0 (December 2026)
+*[Deutsche Version](ANLEITUNG.html)* · Version 1.6.0 (December 2026)
 
 For Fire TV, Android TV, Google TV and Android (phone/tablet). The app contains **no channels and no content** – you use the login details of your own provider.
 
@@ -133,6 +133,14 @@ Manage all groups at once: *Settings → Live TV → Manage groups* (OK = visibl
 - If a version fails, Liri automatically starts another one **in the same language**. Broken episodes are marked.
 - New titles are checked in the background (paused while playing). *Recheck everything* also checks hidden titles again (takes hours).
 - If something still won't play: try **Other version** or **Open in another app**.
+
+**Watch Party – watch together** (from 1.6.0)
+- Everyone watches with **their own playlist** on their own device – Liri only syncs play, pause and position. The title must be in everyone's playlist.
+- **Start:** play a movie or episode → in the bar select **👥 Watch-Party** → *Start Watch-Party* → send the **6-digit code** to your friends.
+- **Join:** in Liri select **👥** at the top → enter the code → *Join*. Liri opens the title at the same position.
+- During the party: reactions (emojis), *☕ Short break?* (break request to everyone), *Ready?* check, and *Offset ±5 s* for a different version.
+- The host decides whether guests may control playback (*Settings → Watch-Party*) and can remove guests.
+- Privacy: only display name, title ID, position and reactions are sent to the other participants – no stream addresses, no login details.
 
 ---
 
