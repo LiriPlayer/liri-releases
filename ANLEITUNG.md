@@ -1,6 +1,6 @@
 # Liri Media Player – Bedienungsanleitung
 
-*[English version](MANUAL.html)* · Stand: Version 1.4.9 (Dezember 2026)
+*[English version](MANUAL.html)* · Stand: Version 1.5.0 (Dezember 2026)
 
 Für Fire TV, Android TV, Google TV und Android (Handy/Tablet). Die App enthält **keine Sender und keine Inhalte** – du verwendest die Zugangsdaten deines eigenen Anbieters.
 
@@ -179,7 +179,7 @@ Die Einstellungen sind in vier Blöcke gegliedert:
 | Playlists | wechseln, hinzufügen, aktualisieren (auch automatisch), Ablaufdatum |
 | Verlauf | zuletzt gesehene Sender, Filme und Serien löschen |
 | Kindersicherung | PIN, gesperrte Kategorien |
-| Sicherung | speichern / laden (Favoriten, Reihenfolgen, Merkliste, Einstellungen, Playlists) – auch auf Boxen ohne Dateiauswahl |
+| Sicherung | speichern / laden (Favoriten, Reihenfolgen, Merkliste, Einstellungen, Playlists) – Zugangsdaten nur mit eigenem Passwort verschlüsselt oder gar nicht; auch auf Boxen ohne Dateiauswahl |
 | **Hilfe & Info** | |
 | Über / Rechtliches | Version, Updates, Datenschutz, Lizenzen |
 | Problem melden | Notiz und technisches Protokoll an den Entwickler |
@@ -206,6 +206,7 @@ Ohne PIN lässt sich nichts sperren.
 - **Problem melden:** *Einstellungen → Problem melden* – kurz beschreiben, was nicht geht → **Senden**. Mitgeschickt werden App-Version, Gerätemodell und ein technisches Protokoll – **keine Zugangsdaten**. Optional eine E-Mail-Adresse für Rückfragen.
 - **Nach einem Absturz** fragt die App beim nächsten Start, ob sie den Bericht senden darf. Optional „Künftig automatisch senden“.
 - **Sicherung:** Vor einem Gerätewechsel *Sicherung speichern* – auf dem neuen Gerät *Sicherung laden*.
+  Beim Speichern wählst du **„Mit Passwort“** (Zugangsdaten und PIN werden mit deinem Passwort verschlüsselt – beim Laden wird danach gefragt) oder **„Ohne Zugangsdaten“** (nur Einstellungen, Favoriten und Merkliste; Zugangsdaten danach neu eingeben). Ohne das Passwort lassen sich die Zugangsdaten nicht wiederherstellen.
 
 **Häufige Fragen**
 - *Keine Filme/Serien?* Diese gibt es nur mit einem Xtream-Login.

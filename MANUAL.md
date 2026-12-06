@@ -1,6 +1,6 @@
 # Liri Media Player – User Guide
 
-*[Deutsche Version](ANLEITUNG.html)* · Version 1.4.9 (December 2026)
+*[Deutsche Version](ANLEITUNG.html)* · Version 1.5.0 (December 2026)
 
 For Fire TV, Android TV, Google TV and Android (phone/tablet). The app contains **no channels and no content** – you use the login details of your own provider.
 
@@ -179,7 +179,7 @@ Settings are grouped in four blocks:
 | Playlists | switch, add, refresh (also automatically), expiry date |
 | History | clear recently watched channels, movies and series |
 | Parental control | PIN, locked categories |
-| Backup | save / load (favourites, orders, watchlist, settings, playlists) – also on boxes without a file picker |
+| Backup | save / load (favourites, orders, watchlist, settings, playlists) – login details only encrypted with your own password, or left out; also on boxes without a file picker |
 | **Help & info** | |
 | About / Legal | version, updates, privacy, licences |
 | Report a problem | note and technical log to the developer |
@@ -206,6 +206,7 @@ Without a PIN nothing can be locked.
 - **Report a problem:** *Settings → Report a problem* – briefly describe what doesn't work → **Send**. App version, device model and a technical log are sent – **no login details**. Optionally an e-mail address for questions.
 - **After a crash** the app asks on the next start whether it may send the report. Optionally "Send automatically in future".
 - **Backup:** before switching devices *Save backup* – on the new device *Load backup*.
+  When saving, choose **"With password"** (login details and PIN are encrypted with your password – you are asked for it when loading) or **"Without login details"** (only settings, favourites and watchlist; enter your login details again afterwards). Without the password the login details cannot be restored.
 
 **FAQ**
 - *No movies/series?* These are only available with an Xtream login.
