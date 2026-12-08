@@ -137,7 +137,7 @@ Manage all groups at once: *Settings → Live TV → Manage groups* (OK = visibl
 **Watch Party – watch together** (from 1.6.0)
 - Everyone watches with **their own playlist** on their own device – Liri only syncs play, pause and position. The title must be in everyone's playlist.
 - **Start:** play a movie or episode → in the bar select **👥 Watch-Party** → *Start Watch-Party* → send the **6-digit code** to your friends.
-- **Join:** in Liri select **👥** at the top → enter the code → *Join*. Liri opens the title at the same position.
+- **Join:** in Liri select the **Liri logo** at the top left → *Join Watch-Party (code)* → enter the code → *Join*. Liri opens the title at the same position.
 - During the party: reactions (emojis), *☕ Short break?* (break request to everyone), *Ready?* check, and *Offset ±5 s* for a different version.
 - The host decides whether guests may control playback (*Settings → Watch-Party*) and can remove guests.
 - Privacy: only display name, title ID, position and reactions are sent to the other participants – no stream addresses, no login details.
@@ -147,7 +147,7 @@ Manage all groups at once: *Settings → Live TV → Manage groups* (OK = visibl
 ## 7. My List & Search
 
 - **My List:** watchlist (movies & series) and favourite channels. Add with **long OK** → "Add to My List" or "+ Watchlist".
-- **Search:** finds channels, movies and series at once. Each title appears only once – other languages with **long OK**.
+- **Search:** finds channels, movies and series at once. Each title appears only once – other languages with **long OK**. Your recent searches appear below the search field.
 
 ---
 

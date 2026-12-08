@@ -137,7 +137,7 @@ Alle Gruppen auf einmal ordnen: *Einstellungen → Live-TV → Gruppen verwalten
 **Watch-Party – gemeinsam schauen** (ab 1.6.0)
 - Jeder schaut mit **seiner eigenen Playlist** auf seinem Gerät – Liri gleicht nur Abspielen, Pause und Position ab. Der Titel muss bei allen in der Playlist sein.
 - **Starten:** Film oder Folge abspielen → in der Leiste auf **👥 Watch-Party** → *Watch-Party starten* → den **6-stelligen Code** an Freunde schicken.
-- **Beitreten:** in Liri oben auf **👥** → Code eingeben → *Beitreten*. Liri öffnet den Titel an derselben Stelle.
+- **Beitreten:** in Liri oben links auf das **Liri-Logo** → *Watch-Party beitreten (Code)* → Code eingeben → *Beitreten*. Liri öffnet den Titel an derselben Stelle.
 - Während der Party: Reaktionen (Emojis), *☕ Kurze Pause?* (Pause-Wunsch an alle), *Bereit?*-Abfrage, bei anderer Fassung *Versatz ±5 s*.
 - Der Gastgeber legt fest, ob Gäste steuern dürfen (*Einstellungen → Watch-Party*), und kann Gäste entfernen.
 - Datenschutz: Es gehen nur Anzeigename, Titel-Kennung, Position und Reaktionen an die anderen Teilnehmer – keine Stream-Adressen, keine Zugangsdaten.
@@ -147,7 +147,7 @@ Alle Gruppen auf einmal ordnen: *Einstellungen → Live-TV → Gruppen verwalten
 ## 7. Meine Liste & Suche
 
 - **Meine Liste:** Merkliste (Filme & Serien) und Lieblingssender. Hinzufügen mit **OK lang** → „Zu Meine Liste hinzufügen“ bzw. „+ Merkliste“.
-- **Suchen:** findet Sender, Filme und Serien gleichzeitig. Jeder Titel erscheint nur einmal – andere Sprachen mit **OK lang**.
+- **Suchen:** findet Sender, Filme und Serien gleichzeitig. Jeder Titel erscheint nur einmal – andere Sprachen mit **OK lang**. Deine letzten Suchen stehen unter dem Suchfeld.
 
 ---
 
